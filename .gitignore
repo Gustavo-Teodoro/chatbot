@@ -1,0 +1,29 @@
+# --- AMBIENTE VIRTUAL ---
+
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+share/
+
+# --- SEGURANÇA  ---
+
+.env
+
+# --- CACHE DO PYTHON ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- CONFIGURAÇÕES DE EDITOR (VS CODE / PYCHARM) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- STREAMLIT ---
+.streamlit/
